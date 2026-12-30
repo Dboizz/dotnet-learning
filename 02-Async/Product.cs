@@ -42,7 +42,7 @@ class Program2 {
         return products.FirstOrDefault(p => p.Id == id);
     }
 
-    static async Task Main()
+    static async Task Main4()
     {
         Console.OutputEncoding = System.Text.Encoding.UTF8;
 
