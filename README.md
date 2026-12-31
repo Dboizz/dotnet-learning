@@ -5,6 +5,7 @@ Ghi lại quá trình tự học C#/.NET, từ nền tảng Java OOP và SQL Ser
 ## Tiến độ
 - [x] LINQ: Where, Select, OrderBy, GroupBy, Join
 - [x] async/await
+- [x] Interface/constructor exercise
 - [ ] Dependency Injection
 - [ ] EF Core (đang học)
 - [ ] ASP.NET Core Web API
