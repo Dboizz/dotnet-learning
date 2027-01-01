@@ -5,9 +5,9 @@ Ghi lại quá trình tự học C#/.NET, từ nền tảng Java OOP và SQL Ser
 ## Tiến độ
 - [x] LINQ: Where, Select, OrderBy, GroupBy, Join
 - [x] async/await
-- [x] Interface/constructor exercise
+- [x] Interface, constructor
 - [x] Dependency Injection
-- [ ] Continous doing exercise Dependency Injection
+- [ ] Luyện thêm bài tập Dependency Injection
 - [ ] EF Core (đang học)
 - [ ] ASP.NET Core Web API
 - [ ] JWT, phân quyền
@@ -15,6 +15,9 @@ Ghi lại quá trình tự học C#/.NET, từ nền tảng Java OOP và SQL Ser
 
 ## Cấu trúc
 - `01-LINQ`: bài tập LINQ trên danh sách sản phẩm và hãng
+- `02-Async`: async/await, chạy lần lượt và song song
+- `02b-Interface`: interface, constructor
+- `03_DI`: đổi nguồn dữ liệu và cách thanh toán mà không sửa service
 - `04-EFCore`: kết nối SQL Server, tạo bảng bằng migration
 
 ## Công nghệ
